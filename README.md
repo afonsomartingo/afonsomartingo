@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=180&section=header&text=Afonso%20Martingo&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%C2%B7%20Building%20AI%20products%20at%20Oito&descSize=16&descAlignY=60" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=180&section=header&text=Afonso%20Martingo&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Founder%20%26%20AI%20Engineer%20%C2%B7%20Oito&descSize=16&descAlignY=60" />
 
 <a href="https://linkedin.com/in/afonso-martingo-carvalho">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
@@ -20,7 +20,7 @@
 
 ### About
 
-- AI engineer at **[Oito](https://github.com/OitoAI)**, a Portuguese studio that designs and ships AI products for companies.
+- Founder and AI engineer at **[Oito](https://github.com/OitoAI)**, a Portuguese studio that designs and ships AI products for companies.
 - I build end-to-end: LLM agents and RAG pipelines, the APIs around them, and the web apps people actually use.
 - Recent work: client platforms in fintech, healthcare, cybersecurity and biotech, an internal AI hub, and agent-driven development workflows.
 - ECE background, with earlier work in computer vision (YOLO) and applied ML.
